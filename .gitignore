@@ -1,0 +1,34 @@
+# --- Données personnelles réelles : ne jamais versionner ---
+Suivi des candidatures.html
+suivi-candidatures*.json
+*.csv
+*.sql
+*.sql.gz
+*.dump
+backups/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Design system privé (tokens.json reste versionné) ---
+docs/design-system/README.md
+docs/design-system/components/
+docs/design-system/design-system.json
+CLAUDE.local.md
+
+# --- Outils locaux ---
+.vibe-wise/
+.claude/settings.local.json
+
+# --- Fabrication ---
+node_modules/
+dist/
+coverage/
+/bin/
+*.log
+.DS_Store
+Thumbs.db
