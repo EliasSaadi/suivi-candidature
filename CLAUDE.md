@@ -21,13 +21,6 @@ Les dépôts sont publics (GitLab, miroir GitHub).
 - Une petite étape à la fois, utilisable et testée avant la suivante.
 - La version HTML reste l'outil en service jusqu'à la bascule : ne pas la modifier sans demande.
 
-## Git
-
-- Ne jamais committer directement sur `develop` ni sur `main`.
-- Les branches `feat/`, `fix/` et `chore/` partent de `develop`, y reviennent par merge request, puis sont supprimées.
-- `develop` reçoit toutes les merge requests de travail.
-- Quand un lot de fonctionnalités est terminé : merge request `develop` → `main`, puis un tag de version (versionnage sémantique : `v0.1.0`, `v0.2.0`…).
-
 ## Design
 
 - Couleurs, polices, espacements et arrondis viennent de `docs/design-system/tokens.json`, en variables CSS. Aucune valeur écrite en dur.
