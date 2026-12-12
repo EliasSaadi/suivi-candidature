@@ -16,7 +16,7 @@ Minimum à lire, dans cet ordre :
 
 | # | Étape | Test |
 |---|---|---|
-| 0 | **`.gitignore`** (fichier HTML, données JSON et CSV, `.env`, exports de base), adresse e-mail de commit (choix assumé : l'adresse habituelle, configuration globale de Git), licence, puis premier commit | `git status` n'affiche pas le fichier HTML |
+| 0 | **`.gitignore`** (fichier HTML, données JSON et CSV, `.env`, exports de base), adresse e-mail de commit « noreply », licence, puis premier commit | `git status` n'affiche pas le fichier HTML ; `git log` ne montre aucune adresse personnelle |
 | 1 | Projets GitLab et GitHub publics, miroir automatique | Un commit poussé sur GitLab apparaît sur GitHub |
 
 ## Phase 1 : socle local
