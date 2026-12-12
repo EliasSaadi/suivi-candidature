@@ -22,6 +22,7 @@ CLAUDE.local.md
 
 # --- Outils locaux ---
 .vibe-wise/
+.passation/
 .claude/settings.local.json
 
 # --- Fabrication ---
